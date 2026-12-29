@@ -1,0 +1,39 @@
+# Indentation: tabs, with closers at the level of the body
+-i=4        # each level is four columns
+-ci=4       # so is a continuation line
+-et=4       # turn each four leading columns into a tab
+-icb        # indent the closing brace of a block
+-cti=3      # indent closing ), ], and } of lists too
+-nola       # don't outdent labels
+-noll       # don't outdent long quotes or comments
+
+# Spacing
+-nsak="my our local if elsif unless while until for foreach"   # my( $x ), if( $x )
+-pt=0       # ( $x )
+-sbt=1      # [ 1, 2 ] but [$i]
+-bt=1       # { a => 1 } but {name}
+-ssp=2      # sub name ( $self )
+-nsfs       # no space before the semicolons in for(;;)
+-wrs="!"    # ! defined $x
+-nasc       # don't add semicolons
+-ndsm       # or delete them
+-nlop       # don't pad the first line of a long condition
+-vxl="if unless and or && ||"   # don't line these up in a column
+
+# Comments and blank lines
+-msc=1      # one space before a side comment
+-nhsc       # a comment under a side comment stays where it is
+-nbbc       # don't add blank lines before comments
+-blbs=0     # or before subs
+-mbl=2      # keep up to two blank lines
+
+# Line breaks
+-fnl        # keep the line breaks that are already there
+
+# These matter only without -fnl
+-l=120      # long lines are okay
+-nce        # else and elsif start their own lines
+-nsbl       # opening sub brace stays on the same line
+-bar        # so does the brace after a long condition
+-boc        # keep the line breaks in lists
+-wn         # keep ( { and } ) together
