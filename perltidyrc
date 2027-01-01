@@ -1,3 +1,6 @@
+# This is licensed under the Artistic License 2.0. See the LICENSE file in
+# https://github.com/briandfoy/brians_perltidy
+
 # Indentation: tabs, with closers at the level of the body
 -i=4        # each level is four columns
 -ci=4       # so is a continuation line
